@@ -1,0 +1,19 @@
+{
+  "name": "AS-532AL COUGAR — Theoretical Training",
+  "short_name": "COUGAR",
+  "description": "AS-532AL Cougar aircrew flashcards — structure, systems, emergency procedures, limitations (BG/EN).",
+  "lang": "bg",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F1318",
+  "theme_color": "#0F1318",
+  "categories": ["education", "reference"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
